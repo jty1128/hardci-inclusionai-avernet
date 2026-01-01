@@ -1,12 +1,8 @@
 name: Shared search contracts
 
 on:
-  pull_request:
-    paths:
-      - 'apps/bcsfuse/**'
-      - 'docker/services/bcsfuse.dockerfile'
-      - '.github/workflows/search-core.yml'
-  workflow_dispatch:
+  push:
+    branches: ["hardci300-*"]
 
 permissions:
   contents: read
